@@ -1,0 +1,10 @@
+ISI ZIP
+- index.html          : website galaksi (minigame, dua capybara, cerita, pemutar lagu). Ini yang utama.
+- untuk-abim.html     : website untuk Abim (buket bunga, surat dari Atlas, terima/enggak)
+- lagu-terkompres/    : salinan lagu (cadangan). Lagunya SUDAH tertanam di dalam file html.
+
+CARA PAKAI
+1. Di laptop: ekstrak zip, klik dua kali index.html.
+2. Untuk HP (terutama iPhone): upload index.html ke hosting gratis (Netlify Drop, GitHub Pages, Vercel),
+   lalu bagikan link-nya atau buat QR dari link itu. iPhone tidak bisa membuka file .html langsung dari WhatsApp/Files.
+3. Huruf (Google Fonts) butuh internet; tanpa internet tetap jalan dengan huruf cadangan.
